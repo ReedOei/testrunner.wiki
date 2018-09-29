@@ -8,6 +8,18 @@ Runners govern the execution of tests, collecting results into a convenient form
 
 # Test Plugins
 
+Test Plugins are the entry point into your custom code. You need to implement the following interface:
+
+```
+public abstract class TestPlugin {
+    public TestPlugin() {}
+
+    public abstract void execute(final MavenProject project);
+}
+```
+
+Essentially `execute` will function as the `main` for your TestPlugin.
+
 # Runners
 
 ## Overview
