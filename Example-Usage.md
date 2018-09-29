@@ -57,7 +57,9 @@ class MyClass extends TestPlugin {
 }
 ```
 
-The pom.xml does not need to be changed, as it still contains the correct class name. Suppose we are using our plugin on a Maven project containing 4 tests in 2 test classes (TestA.test1, TestA.test2, TestB.test1, TestB.test2). Then, running `mvn testrunner:testplugin` on this project, we might expect to see the following. Test outcomes have been chosen arbitrarily.
+The pom.xml does not need to be changed, as it still contains the correct class name. 
+
+Suppose we are using our plugin on a Maven project containing 4 tests in 2 test classes (TestA.test1, TestA.test2, TestB.test1, TestB.test2). Then, running `mvn testrunner:testplugin` on this project, we might expect to see the following. Test outcomes have been chosen arbitrarily.
 
 ```
 com.package.class.TestA.test1: SKIPPED
