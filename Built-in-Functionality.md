@@ -46,6 +46,9 @@ val testOrder = TestLocator.tests(project)
 
 ```java
 final scala.collection.immutable.Stream<String> = TestLocator.tests(project);
+
+// or
+
 final List<String> tests = scala.collection.JavaConverters.bufferAsJavaList(TestLocator.tests(project).toList().toBuffer());
 ```
 
