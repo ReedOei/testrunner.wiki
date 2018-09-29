@@ -6,7 +6,7 @@ You can see it's source code [here](https://github.com/ReedOei/testrunner/blob/m
 ## Runners
 There are several ways to run tests.
 The easiest is to simply use the `RunnerFactory` to create a runner for you.
-To do so, simply do:
+To do so, simply write:
 
 ```scala
 val runner = RunnerFactory.from(project)
