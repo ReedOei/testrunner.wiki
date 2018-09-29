@@ -21,7 +21,7 @@ This allows runners to execute a stream of tests (or a standard Java list, via `
 
 They do **not** execute the tests themselves, but instead create a separate process which runs an [Executor](#Executors). The various options governing this child process (e.g., environment variables, Java options) may be controlled via the [ExecutionInfo](#ExecutionInfo).
 
-## CreationRunners 
+## Creating a Runner 
 
 The simplest method of creating a Runner is to use the Runner factory:
 
