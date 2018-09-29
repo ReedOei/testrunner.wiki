@@ -45,7 +45,7 @@ val testOrder = TestLocator.tests(project)
 ```
 
 ```java
-final scala.collection.immutable.Stream<String> = TestLocator.tests(project);
+final scala.collection.immutable.Stream<String> testStream = TestLocator.tests(project);
 
 // or
 
