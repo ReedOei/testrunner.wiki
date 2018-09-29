@@ -68,5 +68,16 @@ An executor configures the JUnitRunner for executing a lists of test methods, th
 
 # Test Run Results
 
+The following methods are available for TestRunResults:
+
+```
+public List<String> testOrder();
+public Map<TestResult> results();
+public Map<DiffContainer> diffs();
+```
+
+A test result contains the following information: name, result (PASS, ERROR, FAILURE, or SKIPPED), time (in seconds), and stack trace (only applies if the test did not pass and was not skipped).
 
 # Configuration
+
+The configuration object is used to keep track of properties, and provide a convenient interface for extracting properties without needing to manually specify type conversions. When the TestPlugin execution starts, the System properties will be copied into it. Additionally, all properties store in the global singleton Configuration (`Configuration.config()`) will be copied to the child process created by a Runner by default (though this may not hold for any runners not defined in this Project).
