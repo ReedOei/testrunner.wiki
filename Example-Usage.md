@@ -5,7 +5,8 @@ For example, if my class looks like this:
 package com.my.package
 
 class MyClass extends TestPlugin {
-    def execute(project: MavenProject): Unit = TestPluginPlugin.mojo().getLog().info("Hello world from the testrunner!")
+    def execute(project: MavenProject): Unit = 
+        TestPluginPlugin.mojo().getLog().info("Hello world from the testrunner!")
 }
 ```
 
