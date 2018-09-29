@@ -10,7 +10,7 @@ Runners govern the execution of tests, collecting results into a convenient form
 
 Test Plugins are the entry point into your custom code. You need to implement the following interface:
 
-```
+```java
 public abstract class TestPlugin {
     public TestPlugin() {}
 
