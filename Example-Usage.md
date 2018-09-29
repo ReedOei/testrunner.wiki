@@ -53,7 +53,7 @@ class MyClass extends TestPlugin {
 
     private def printResults(runResult: TestRunResult): Unit =
         runResult.results()
-            .forEach((testName, testResult) => println(testName + ": "+  testResult.result))
+        forEach((testName, testResult) => println(testName + ": "+  testResult.result))
 }
 ```
 
