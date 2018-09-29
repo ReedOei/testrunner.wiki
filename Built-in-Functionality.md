@@ -1,7 +1,7 @@
 ## Plugins
 There is one test plugin already built-in, which simply runs tests and outputs the results to a JSON file.
 It's not terribly interesting on it's own, but it demonstrates a number of features and may be a helpful guide to follow.
-You can see it's source code [here](https://github.com/ReedOei/testrunner-maven-plugin/blob/master/src/main/scala/com/reedoei/testrunner/mavenplugin/TestRunner.scala).
+You can see it's source code [here](https://github.com/ReedOei/testrunner/blob/master/testrunner-maven-plugin/src/main/scala/com/reedoei/testrunner/mavenplugin/TestRunner.scala).
 
 ## Runners
 There are several ways to run tests.
