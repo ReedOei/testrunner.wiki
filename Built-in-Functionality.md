@@ -25,14 +25,14 @@ The two following runners are available:
 - FixedOrderRunner: The FixedOrderRunner will simply run the specified list of tests in a given order.
 - SmartRunner: The SmartRunner will run tests in a given order, but will also automatically timeout tests using knowledge from prior runs, detect flaky tests, and do some basic sanity checking of results.
 
-Runners will all return an `Option[TestRunResult]`, where `TestRunResult` contains the following methods for accessing data:
+Runners will all return an `Try[TestRunResult]`, where `TestRunResult` contains the following methods for accessing data:
 ```java
 public java.util.List<java.lang.String> testOrder();
 public java.util.Map<java.lang.String,TestResult> results();
 public java.util.Map<java.lang.String,DiffContainer> diffs(); // This will be empty if the capture_state property (above) is not set to true.
 ```
 
-The SmartRunner is used by default.
+The [SmartRunner](https://github.com/ReedOei/testrunner/blob/master/testrunner-running/src/main/scala/com/reedoei/testrunner/runner/SmartRunner.scala) is used by default.
 
 ## Utility
 
@@ -42,6 +42,11 @@ If you do not know the list of tests in your project, you may obtain them by usi
 
 ```scala
 val testOrder = TestLocator.tests(project)
+```
+
+```java
+final scala.collection.immutable.Stream<String> = TestLocator.tests(project);
+final List<String> tests = scala.collection.JavaConverters.bufferAsJavaList(TestLocator.tests(project).toList().toBuffer());
 ```
 
 This will return a list of fully qualified test names that can be passed to a runner in the same order that surefire would return.
