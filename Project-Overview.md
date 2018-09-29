@@ -82,7 +82,7 @@ An executor configures the JUnitRunner for executing a lists of test methods, th
 
 The following methods are available for TestRunResults:
 
-```
+```java
 public List<String> testOrder();
 public Map<TestResult> results();
 public Map<DiffContainer> diffs();
